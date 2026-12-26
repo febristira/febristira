@@ -2,9 +2,11 @@
 
 <div align="center">
 
-### Fullstack Developer · Systems Engineer · Automation Builder
+### Fullstack Developer
 
-Building practical software for real-world problems.
+Business Systems · Automation · Software Engineering
+
+Building software that simplifies complex workflows.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-DEVANTARY-722F37?style=for-the-badge&logo=vercel&logoColor=white)](https://devantary.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=febristira&style=for-the-badge&color=722F37&label=PROFILE+VIEWS)
@@ -13,40 +15,51 @@ Building practical software for real-world problems.
 
 ---
 
-### `whoami`
+### `00 / ABOUT ME`
+
+I build practical software that connects people, processes, and technology.
+
+My interests span fullstack engineering, business applications, system integration, and AI-powered automation. I enjoy turning complex workflows into simple, reliable, and maintainable software.
 
 ```javascript
 const febristira = {
     role: "Fullstack Developer",
+
     focus: [
         "Business Systems",
         "Web Engineering",
-        "AI & Automation",
-        "System Architecture"
+        "System Integration",
+        "AI & Automation"
     ],
+
     building: [
-        "Business Management Systems",
-        "Personal Productivity Tools",
-        "AI-powered Workflows"
+        "Business Applications",
+        "Operational Systems",
+        "Developer Tools"
     ],
-    stack: ["Laravel", "React", "PHP", "JavaScript"],
+
+    primaryStack: [
+        "Laravel",
+        "React",
+        "PHP",
+        "TypeScript"
+    ],
+
     exploring: [
         "AI Engineering",
-        "Infrastructure",
-        "System Design"
+        "System Design",
+        "Infrastructure"
     ],
-    philosophy: "Build useful systems. Keep things simple."
+
+    philosophy:
+        "Build useful systems. Keep things simple."
 };
 ```
 
-I enjoy building software that makes everyday work simpler and business processes more efficient.
-
-My work revolves around web development, business applications, system integration, and automation. I care about both the experience people interact with and the engineering behind the scenes.
-
-- Developing business applications with Laravel, React, and modern web technologies.
+- Developing business applications with Laravel and React.
 - Designing systems that connect business processes and data.
 - Exploring AI engineering and practical workflow automation.
-- Studying Informatics Engineering while continuously building real-world projects.
+- Studying Informatics Engineering while building real-world projects.
 
 ---
 
@@ -81,7 +94,29 @@ My work revolves around web development, business applications, system integrati
 
 ---
 
-### `02 / GITHUB ANALYTICS`
+### `02 / FEATURED PROJECTS`
+
+**MahirCenter**
+
+Business management platform focused on operational workflows, financial processes, and system integration.
+
+`Laravel` `PHP` `MySQL` `Google Apps Script`
+
+**Mahir Attendance**
+
+Attendance management system with QR-based check-in, workspace management, and PWA capabilities.
+
+`Laravel` `React` `Inertia.js` `Tailwind CSS`
+
+**Toko Abu Yahya**
+
+E-commerce platform for bookstore operations, product management, and order processing.
+
+`Laravel` `React` `Inertia.js` `MySQL`
+
+---
+
+### `03 / GITHUB ANALYTICS`
 
 <div align="center">
 
@@ -95,7 +130,7 @@ My work revolves around web development, business applications, system integrati
 
 ---
 
-### `03 / CURRENTLY EXPLORING`
+### `04 / CURRENTLY EXPLORING`
 
 | Area | Focus |
 |---|---|
@@ -104,16 +139,6 @@ My work revolves around web development, business applications, system integrati
 | AI Engineering | LLM integration, AI agents, and practical applications |
 | Automation | Workflow orchestration and system integration |
 | Infrastructure | Linux servers, deployment, and self-hosting |
-
----
-
-### `04 / SELECTED INTERESTS`
-
-- Business application development
-- Open-source software and self-hosted tools
-- AI-powered development workflows
-- System architecture and database design
-- Developer productivity and automation
 
 ---
 
@@ -128,5 +153,7 @@ My work revolves around web development, business applications, system integrati
 <br/>
 
 <sub>Building useful things, one commit at a time.</sub>
+
+<sub>Designed with curiosity. Built with purpose.</sub>
 
 </div>
