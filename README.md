@@ -7,7 +7,7 @@
 Building practical software for real-world problems.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-DEVANTARY-722F37?style=for-the-badge&logo=vercel&logoColor=white)](https://devantary.com)
-![Profile Views](https://komarev.com/ghpvc/?username=febrizz&style=for-the-badge&color=722F37&label=PROFILE+VIEWS)
+![Profile Views](https://komarev.com/ghpvc/?username=febristira&style=for-the-badge&color=722F37&label=PROFILE+VIEWS)
 
 </div>
 
@@ -85,11 +85,11 @@ My work revolves around web development, business applications, system integrati
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=febrizz&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C08497&icon_color=C08497&text_color=E6EDF3&rank_icon=github" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=febristira&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C08497&icon_color=C08497&text_color=E6EDF3&rank_icon=github" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=febrizz&layout=compact&hide_border=true&bg_color=0D1117&title_color=C08497&text_color=E6EDF3&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=febristira&layout=compact&hide_border=true&bg_color=0D1117&title_color=C08497&text_color=E6EDF3&langs_count=6" />
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=febrizz&hide_border=true&background=0D1117&ring=C08497&fire=E8A0BF&currStreakLabel=C08497&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=febristira&hide_border=true&background=0D1117&ring=C08497&fire=E8A0BF&currStreakLabel=C08497&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" />
 
 </div>
 
@@ -122,7 +122,7 @@ My work revolves around web development, business applications, system integrati
 <div align="center">
 
 [![Website](https://img.shields.io/badge/WEBSITE-722F37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://devantary.com)
-[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/febrizz)
+[![GitHub](https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/febristira)
 [![Email](https://img.shields.io/badge/EMAIL-8B5E83?style=for-the-badge&logo=gmail&logoColor=white)](mailto:febristira@email.com)
 
 <br/>
